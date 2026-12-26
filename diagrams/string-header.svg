@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 172" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs><marker id="sb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b9cf6"/></marker></defs>
+  <rect width="640" height="172" fill="#181b20" rx="10"/>
+  <text x="20" y="32" fill="#a09d97">s := "héllo" (string header)</text>
+  <g font-family="Cascadia Code, Consolas, monospace" fill="#e4e2dd">
+    <rect x="20" y="42" width="150" height="64" fill="#1e2228" stroke="#5b9cf6" rx="6"/>
+    <line x1="20" y1="74" x2="170" y2="74" stroke="#2a2f37"/>
+    <text x="32" y="63">ptr</text><text x="32" y="95">len = 6</text>
+  </g>
+  <g stroke="#e8b86d" stroke-width="2"><line x1="328" y1="40" x2="436" y2="40"/><line x1="328" y1="40" x2="328" y2="48"/><line x1="436" y1="40" x2="436" y2="48"/></g>
+  <text x="382" y="32" fill="#e8b86d" text-anchor="middle">é = 2 bytes</text>
+  <g font-family="Cascadia Code, Consolas, monospace" font-size="15" fill="#f4f2ee" text-anchor="middle">
+    <rect x="270" y="52" width="56" height="44" fill="#1e2228" stroke="#2a2f37"/><text x="298" y="79">h</text>
+    <rect x="326" y="52" width="56" height="44" fill="#262118" stroke="#2a2f37"/><text x="354" y="79" fill="#e8b86d">C3</text>
+    <rect x="382" y="52" width="56" height="44" fill="#262118" stroke="#2a2f37"/><text x="410" y="79" fill="#e8b86d">A9</text>
+    <rect x="438" y="52" width="56" height="44" fill="#1e2228" stroke="#2a2f37"/><text x="466" y="79">l</text>
+    <rect x="494" y="52" width="56" height="44" fill="#1e2228" stroke="#2a2f37"/><text x="522" y="79">l</text>
+    <rect x="550" y="52" width="56" height="44" fill="#1e2228" stroke="#2a2f37"/><text x="578" y="79">o</text>
+  </g>
+  <g fill="#7d828b" font-size="12" text-anchor="middle">
+    <text x="298" y="114">0</text><text x="354" y="114">1</text><text x="410" y="114">2</text><text x="466" y="114">3</text><text x="522" y="114">4</text><text x="578" y="114">5</text>
+  </g>
+  <text x="270" y="146" fill="#a09d97">bytes: read-only, UTF-8; len counts these 6 bytes</text>
+  <path d="M170 58 C 215 58, 240 66, 266 72" fill="none" stroke="#5b9cf6" stroke-width="2" marker-end="url(#sb)"/>
+</svg>

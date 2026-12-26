@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs><marker id="ga" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b9cf6"/></marker>
+  <marker id="gs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f0a35e"/></marker></defs>
+  <rect width="760" height="380" fill="#181b20" rx="10"/>
+  <!-- global run queue -->
+  <rect x="250" y="18" width="260" height="44" fill="#1e2228" stroke="#2a2f37" rx="6"/>
+  <text x="262" y="45" fill="#a09d97">global run queue</text>
+  <g fill="#7ee0a1"><circle cx="420" cy="40" r="9"/><circle cx="444" cy="40" r="9"/></g>
+  <!-- P0 -->
+  <g>
+    <rect x="30" y="100" width="300" height="80" fill="#1e2228" stroke="#c792ea" rx="6"/>
+    <text x="42" y="122" fill="#c792ea">P0 (processor)</text>
+    <text x="42" y="146" fill="#a09d97">local run queue (max 256)</text>
+    <g fill="#7ee0a1"><circle cx="230" cy="160" r="9"/><circle cx="254" cy="160" r="9"/><circle cx="278" cy="160" r="9"/><circle cx="302" cy="160" r="9"/></g>
+    <rect x="30" y="220" width="300" height="56" fill="#1e2228" stroke="#5b9cf6" rx="6"/>
+    <text x="42" y="244" fill="#5b9cf6">M0 (OS thread)</text>
+    <text x="42" y="264" fill="#e4e2dd">running:</text>
+    <circle cx="120" cy="259" r="10" fill="#7ee0a1"/>
+    <path d="M180 180 L180 218" stroke="#5b9cf6" stroke-width="2" fill="none" marker-end="url(#ga)"/>
+  </g>
+  <!-- P1 -->
+  <g>
+    <rect x="430" y="100" width="300" height="80" fill="#1e2228" stroke="#c792ea" rx="6"/>
+    <text x="442" y="122" fill="#c792ea">P1 (processor)</text>
+    <text x="442" y="146" fill="#a09d97">local run queue: empty</text>
+    <rect x="430" y="220" width="300" height="56" fill="#1e2228" stroke="#5b9cf6" rx="6"/>
+    <text x="442" y="244" fill="#5b9cf6">M1 (OS thread)</text>
+    <text x="442" y="264" fill="#e4e2dd">running:</text>
+    <circle cx="520" cy="259" r="10" fill="#7ee0a1"/>
+    <path d="M580 180 L580 218" stroke="#5b9cf6" stroke-width="2" fill="none" marker-end="url(#ga)"/>
+  </g>
+  <!-- steal arrow -->
+  <path d="M325 158 C 370 158, 390 140, 428 140" stroke="#f0a35e" stroke-width="2" fill="none" stroke-dasharray="5 4" marker-end="url(#gs)"/>
+  <text x="338" y="196" fill="#f0a35e">P1 steals half</text>
+  <!-- blocked syscall -->
+  <rect x="430" y="306" width="300" height="56" fill="#1e2228" stroke="#2a2f37" rx="6"/>
+  <text x="442" y="330" fill="#a09d97">M2: blocked in a syscall</text>
+  <text x="442" y="350" fill="#a09d97">(its P was handed to another M)</text>
+  <circle cx="700" cy="334" r="10" fill="#7ee0a1" opacity="0.5"/>
+  <!-- legend -->
+  <circle cx="44" cy="330" r="9" fill="#7ee0a1"/><text x="60" y="335" fill="#e4e2dd">G = goroutine</text>
+  <text x="30" y="358" fill="#a09d97">GOMAXPROCS = number of Ps (here 2)</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs><marker id="si" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b9cf6"/></marker></defs>
+  <rect width="760" height="300" fill="#181b20" rx="10"/>
+  <text x="20" y="28" fill="#a09d97">var n Notifier = EmailNotifier{...}</text>
+  <g font-family="Cascadia Code, Consolas, monospace" fill="#e4e2dd">
+    <rect x="20" y="50" width="150" height="64" fill="#1e2228" stroke="#5b9cf6" rx="6"/>
+    <line x1="20" y1="82" x2="170" y2="82" stroke="#2a2f37"/>
+    <text x="32" y="71">tab  *itab</text><text x="32" y="103">data *value</text>
+    <rect x="290" y="50" width="260" height="90" fill="#1e2228" stroke="#c792ea" rx="6"/>
+    <line x1="290" y1="80" x2="550" y2="80" stroke="#2a2f37"/><line x1="290" y1="110" x2="550" y2="110" stroke="#2a2f37"/>
+    <text x="302" y="70">interface: Notifier</text><text x="302" y="100">type: EmailNotifier</text><text x="302" y="130">fun[0]: Notify ●</text>
+    <rect x="290" y="186" width="260" height="40" fill="#1e2228" stroke="#2a2f37" rx="6"/>
+    <text x="302" y="211">EmailNotifier{from: "ops@x.com"}</text>
+    <rect x="600" y="104" width="140" height="40" fill="#1e2228" stroke="#2a2f37" rx="6"/>
+    <text x="612" y="129">Notify's code</text>
+  </g>
+  <text x="20" y="134" fill="#5b9cf6">interface value: 2 words</text>
+  <text x="290" y="42" fill="#c792ea">itab: built once per (interface, type) pair, cached</text>
+  <text x="290" y="178" fill="#a09d97">the value (copied to the heap if not a pointer)</text>
+  <path d="M170 66 C 220 66, 250 66, 286 66" fill="none" stroke="#5b9cf6" stroke-width="2" marker-end="url(#si)"/>
+  <path d="M170 98 C 230 98, 240 205, 286 205" fill="none" stroke="#5b9cf6" stroke-width="2" marker-end="url(#si)"/>
+  <path d="M470 125 C 530 125, 560 124, 596 124" fill="none" stroke="#5b9cf6" stroke-width="2" marker-end="url(#si)"/>
+  <g font-family="Cascadia Code, Consolas, monospace" fill="#e4e2dd">
+    <rect x="20" y="246" width="150" height="40" fill="#1e2228" stroke="#2a2f37" rx="6"/>
+    <line x1="95" y1="246" x2="95" y2="286" stroke="#2a2f37"/>
+    <text x="32" y="271">type</text><text x="107" y="271">data</text>
+  </g>
+  <text x="190" y="262" fill="#e4e2dd">any / interface{} (eface)</text>
+  <text x="190" y="282" fill="#a09d97">a type pointer instead of an itab: no method table, because there are no methods</text>
+</svg>

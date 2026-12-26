@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 262" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <defs><marker id="sa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b9cf6"/></marker></defs>
+  <rect width="760" height="262" fill="#181b20" rx="10"/>
+  <text x="20" y="22" fill="#a09d97">s := []int{1, 2, 3, 4, 5} (cap 6)</text>
+  <g font-family="Cascadia Code, Consolas, monospace" fill="#e4e2dd">
+    <rect x="20" y="30" width="150" height="96" fill="#1e2228" stroke="#5b9cf6" rx="6"/>
+    <line x1="20" y1="62" x2="170" y2="62" stroke="#2a2f37"/><line x1="20" y1="94" x2="170" y2="94" stroke="#2a2f37"/>
+    <text x="32" y="51">ptr</text><text x="32" y="83">len = 5</text><text x="32" y="115">cap = 6</text>
+    <rect x="20" y="150" width="150" height="96" fill="#1e2228" stroke="#c792ea" rx="6"/>
+    <line x1="20" y1="182" x2="170" y2="182" stroke="#2a2f37"/><line x1="20" y1="214" x2="170" y2="214" stroke="#2a2f37"/>
+    <text x="32" y="171">ptr</text><text x="32" y="203">len = 2</text><text x="32" y="235">cap = 5</text>
+  </g>
+  <text x="20" y="144" fill="#c792ea">part := s[1:3]</text>
+  <text x="440" y="82" fill="#a09d97">backing array (shared by both headers)</text>
+  <g font-family="Cascadia Code, Consolas, monospace" font-size="16" fill="#f4f2ee" text-anchor="middle">
+    <rect x="330" y="95" width="60" height="44" fill="#1e2228" stroke="#2a2f37"/><text x="360" y="123">1</text>
+    <rect x="390" y="95" width="60" height="44" fill="#1e2228" stroke="#2a2f37"/><text x="420" y="123">2</text>
+    <rect x="450" y="95" width="60" height="44" fill="#1e2228" stroke="#2a2f37"/><text x="480" y="123">3</text>
+    <rect x="510" y="95" width="60" height="44" fill="#1e2228" stroke="#2a2f37"/><text x="540" y="123">4</text>
+    <rect x="570" y="95" width="60" height="44" fill="#1e2228" stroke="#2a2f37"/><text x="600" y="123">5</text>
+    <rect x="630" y="95" width="60" height="44" fill="#121417" stroke="#2a2f37" stroke-dasharray="4 3"/><text x="660" y="123" fill="#7d828b" font-size="12">spare</text>
+  </g>
+  <g fill="#7d828b" font-size="12" text-anchor="middle">
+    <text x="360" y="155">0</text><text x="420" y="155">1</text><text x="480" y="155">2</text><text x="540" y="155">3</text><text x="600" y="155">4</text><text x="660" y="155">5</text>
+  </g>
+  <path d="M170 46 C 260 46, 330 55, 356 92" fill="none" stroke="#5b9cf6" stroke-width="2" marker-end="url(#sa)"/>
+  <path d="M170 166 C 300 166, 396 172, 402 143" fill="none" stroke="#c792ea" stroke-width="2" marker-end="url(#sa)"/>
+  <g stroke="#c792ea" stroke-width="2"><line x1="392" y1="182" x2="508" y2="182"/><line x1="392" y1="176" x2="392" y2="188"/><line x1="508" y1="176" x2="508" y2="188"/>
+    <line x1="392" y1="214" x2="688" y2="214"/><line x1="392" y1="208" x2="392" y2="220"/><line x1="688" y1="208" x2="688" y2="220"/></g>
+  <text x="520" y="187" fill="#c792ea" font-size="13">part's len 2</text>
+  <text x="392" y="238" fill="#c792ea" font-size="13">part's cap 5: from its start to the end of the array</text>
+</svg>
