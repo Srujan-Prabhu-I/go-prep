@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 262" font-family="Segoe UI, Arial, sans-serif" font-size="14">
   <defs><marker id="sa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5b9cf6"/></marker></defs>
   <rect width="760" height="262" fill="#181b20" rx="10"/>
-  <text x="20" y="22" fill="#a09d97">s := []int{1, 2, 3, 4, 5} (cap 6)</text>
+  <text x="20" y="22" fill="#a09d97">s := append([]int{1, 2, 3}, 4, 5)</text>
   <g font-family="Cascadia Code, Consolas, monospace" fill="#e4e2dd">
     <rect x="20" y="30" width="150" height="96" fill="#1e2228" stroke="#5b9cf6" rx="6"/>
     <line x1="20" y1="62" x2="170" y2="62" stroke="#2a2f37"/><line x1="20" y1="94" x2="170" y2="94" stroke="#2a2f37"/>
