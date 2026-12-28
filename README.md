@@ -2,7 +2,7 @@
 
 Go for backend work, from the first program to concurrency, testing and the runtime. 16 chapters, for Go 1.27.
 
-Put together with the help of AI tools, as my own study material.
+Compiled as my own study and revision material.
 
 ## Chapters
 
