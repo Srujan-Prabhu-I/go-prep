@@ -25,6 +25,10 @@ Compiled as my own study and revision material.
 | 15 | [Testing and the Backend Standard Library](ch15-testing-and-backend-stdlib.md) |
 | 16 | [Building Concurrent Components](ch16-concurrent-components.md) |
 
+## Doubts
+
+[Questions I had while reading](doubts/README.md), one file per chapter.
+
 ## Related
 
 - [DSA Handbook in Go](https://github.com/Srujan-Prabhu-I/dsa-prep)
